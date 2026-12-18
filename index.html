@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>寒假陀螺冬令營｜DOOOG Robotics</title>
-<meta name="claude:search" content="DOOOG Robotics 巧飛俠科技的寒假 3D 列印陀螺冬令營介紹頁，給比賽現場掃 QR code 的家長和學生看。頁面有從陀螺到 3D 列印再到機器人的學習路線、3D 列印的好處、營隊特色、可左右滑動的講義內頁、三個寒假時段、報名按鈕和店家聯絡資訊。淺色底配黑色與紅色，手機優先的招生單頁，報名按鈕固定在畫面底部。">
+<meta name="claude:search" content="DOOOG Robotics 巧飛俠科技的寒假 3D 列印陀螺冬令營介紹頁，給比賽現場掃 QR code 的家長和學生看。頁面有從陀螺到 3D 列印再到機器人的學習路線、3D 列印的好處、營隊特色、陀螺物理公式說明、可左右滑動的講義內頁、三個寒假時段、報名按鈕和店家聯絡資訊。淺色底配黑色與紅色，手機優先的招生單頁，報名按鈕固定在畫面底部。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
@@ -55,6 +55,12 @@ h3{font-size:20px;margin:26px 0 10px}
 .shop dt{color:var(--sub);font-size:15px}
 .shop dd{margin:0;font-weight:700;overflow-wrap:anywhere}
 .shop a{color:var(--ink)}
+.fx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:420px){.fx{grid-template-columns:minmax(0,1fr)}}
+.fx div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.fx b{display:block;font-size:24px;color:var(--red);font-family:"Times New Roman",serif;font-style:italic;white-space:nowrap}
+.fx strong{display:block;font-size:17px;margin:2px 0 4px}
+.fx span{display:block;color:var(--sub);font-size:15px;line-height:1.5}
 .gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:none}
 .gal::-webkit-scrollbar{display:none}
 .gal figure{flex:0 0 100%;scroll-snap-align:start;margin:0}
@@ -151,16 +157,32 @@ footer{padding:24px 0 40px;text-align:center;color:var(--sub);font-size:14px}
 </section>
 
 <section>
+  <h2>一顆陀螺，藏著 4 個物理公式</h2>
+  <p class="lead">我們不教「哪個零件最強」，而是教孩子用物理看懂為什麼。</p>
+  <div class="fx">
+    <div><b>I = m × r²</b><strong>轉動慣量</strong><span>配重放外圈，距離變 5 倍、轉動慣量變 25 倍，陀螺轉得更穩。</span></div>
+    <div><b>E = ½ I ω²</b><strong>轉動動能</strong><span>轉速變 2 倍，撞擊能量變 4 倍。發射越有力，撞得越有力。</span></div>
+    <div><b>τ = r × F</b><strong>扭矩</strong><span>突出點越明顯，越容易被對手扭開。看懂它，就知道怎麼設計不被爆。</span></div>
+    <div><b>Ω = mgh ÷ Iω</b><strong>進動</strong><span>重心越高越容易晃。這就是為什麼高度 60 最均衡。</span></div>
+  </div>
+</section>
+
+<section>
   <h2>上課講義搶先看</h2>
-  <p class="lead">52 頁、9 個章節，用真正的物理公式教孩子設計陀螺。左右滑動看看。</p>
+  <p class="lead">52 頁、9 個章節，從結構、配重到實戰打法。左右滑動看 10 頁內容。</p>
   <div class="gal" id="gal" tabindex="0" aria-label="講義內頁，可左右滑動">
     <figure><img src="slides/s2.jpg" alt="講義目錄：結構、配重、上蓋、固鎖、軸心、組合分析六個章節" loading="lazy"><figcaption>六大章節，從結構學到組合分析</figcaption></figure>
     <figure><img src="slides/s8.jpg" alt="講義內頁：轉動慣量 I = m × r²" loading="lazy"><figcaption>配重學：用轉動慣量解釋陀螺為什麼站得住</figcaption></figure>
     <figure><img src="slides/s14.jpg" alt="講義內頁：F有效 = F × cosθ，葉片數的攻守取捨" loading="lazy"><figcaption>上蓋學：用力的分解看懂攻擊和防守</figcaption></figure>
+    <figure><img src="slides/s22.jpg" alt="講義內頁：固鎖 1 到 0 系列的復活能力和被爆機率比較圖" loading="lazy"><figcaption>固鎖學：一張圖看懂復活能力和被爆機率</figcaption></figure>
     <figure><img src="slides/s24.jpg" alt="講義內頁：扭矩 τ = r × F，為什麼容易被爆" loading="lazy"><figcaption>固鎖學：用扭矩解釋為什麼會被爆</figcaption></figure>
+    <figure><img src="slides/s27.jpg" alt="講義內頁：進動公式與高度 50、60、70 的比較" loading="lazy"><figcaption>固鎖學：用進動公式解釋為什麼高度 60 最均衡</figcaption></figure>
+    <figure><img src="slides/s35.jpg" alt="講義內頁：左旋陀螺為什麼能吸收對方轉速，角動量 L = Iω" loading="lazy"><figcaption>軸心學：用角動量解釋左旋為什麼能吸收轉速</figcaption></figure>
     <figure><img src="slides/s40.jpg" alt="講義內頁：鯊魚陀螺六邊形能力分析圖" loading="lazy"><figcaption>組合分析：用六邊形比較不同組合</figcaption></figure>
+    <figure><img src="slides/s45.jpg" alt="講義內頁：轉動動能 E = ½Iω²，撞擊的能量從哪裡來" loading="lazy"><figcaption>進階物理：撞擊的能量從哪裡來</figcaption></figure>
+    <figure><img src="slides/s48.jpg" alt="講義內頁：逆軌打法，用時鐘方向決定發射傾斜方向" loading="lazy"><figcaption>實戰打法：斜著發射，讓陀螺自己走過去</figcaption></figure>
   </div>
-  <div class="gnav"><button type="button" id="prev" aria-label="上一頁">‹</button><span id="gnum">1 / 5</span><button type="button" id="next" aria-label="下一頁">›</button></div>
+  <div class="gnav"><button type="button" id="prev" aria-label="上一頁">‹</button><span id="gnum">1 / 10</span><button type="button" id="next" aria-label="下一頁">›</button></div>
 </section>
 
 <section>
